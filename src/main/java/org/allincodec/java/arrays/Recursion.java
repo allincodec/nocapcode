@@ -1,5 +1,13 @@
 package org.allincodec.java.arrays;
 
+/**
+ * Palindrome Check via Recursion
+ *
+ * <h2>Problem Statement</h2>
+ * Given a string, determine whether it is a palindrome using recursion instead of
+ * iteration: compare the characters at the two ends and recurse inward until the
+ * pointers cross or a mismatch is found.
+ */
 public class Recursion {
 
     /**

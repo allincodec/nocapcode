@@ -1,5 +1,18 @@
 package org.allincodec.java.arrays;
 
+/**
+ * Reverse Each Word in a Sentence
+ *
+ * <h2>Problem Statement</h2>
+ * Given a string, reverse the characters of a single word in place, and separately,
+ * given a sentence made of space-separated words, reverse the characters within each
+ * word while keeping the words in their original order.
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * "The smart" -> "ehT trams"
+ * </pre>
+ */
 public class ReverseWords {
 
     public static String reverseWord(String s) {

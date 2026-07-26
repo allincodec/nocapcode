@@ -1,5 +1,18 @@
-package org.allincodec.twopointer;
+package org.allincodec.java.twopointer;
 
+/**
+ * Valid Palindrome (Alphanumeric, Case-Insensitive)
+ *
+ * <h2>Problem Statement</h2>
+ * Given a string s, determine whether it is a palindrome after considering only
+ * alphanumeric characters and ignoring case. Non-alphanumeric characters are skipped
+ * entirely using a two-pointer scan from both ends.
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * "Madam, in Eden, Im Adam" -> true
+ * </pre>
+ */
 public class ValidPalindrome {
 
     public static boolean isPalindrome(String s) {

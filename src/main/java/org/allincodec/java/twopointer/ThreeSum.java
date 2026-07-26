@@ -1,4 +1,4 @@
-package org.allincodec.twopointer;
+package org.allincodec.java.twopointer;
 
 import java.util.ArrayList;
 import java.util.Arrays;

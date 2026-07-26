@@ -1,5 +1,21 @@
 package org.allincodec.java.arrays;
 
+/**
+ * Minimum Adjacent Swaps to Make a String Palindrome
+ *
+ * <h2>Problem Statement</h2>
+ * Given a string s, find the minimum number of adjacent character swaps required
+ * to rearrange it into a palindrome. Two pointers scan from both ends inward; when
+ * the characters at the ends don't match, the nearest occurrence of the left
+ * character is bubbled (via adjacent swaps) next to the right pointer.
+ * <p>
+ * It is assumed the input can be rearranged into a valid palindrome.
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * s = "arcacer" -> minimum swaps to reach a palindrome
+ * </pre>
+ */
 public class MakePalindrome {
 
 

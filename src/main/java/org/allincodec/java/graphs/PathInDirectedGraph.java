@@ -98,7 +98,7 @@ public class PathInDirectedGraph {
         // BFS to check reachability from node 1 to node A
         Queue<Integer> queue = new LinkedList<>();
         boolean[] visited = new boolean[A + 1];
-
+        
         queue.offer(1);
         visited[1] = true;
 

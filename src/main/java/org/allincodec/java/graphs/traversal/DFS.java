@@ -6,6 +6,14 @@ import org.allincodec.java.graphs.DoublyLinkedList;
 import java.util.LinkedList;
 import java.util.Queue;
 
+/**
+ * Depth-First Traversal of a Graph
+ *
+ * <h2>Problem Statement</h2>
+ * Given a directed graph and a source vertex, perform a depth-first traversal
+ * starting from that source: visit the source, then recursively visit an unvisited
+ * neighbor before backtracking, using a visited array to avoid revisiting nodes.
+ */
 public class DFS {
 
     public void depthFirstSearch(DirectedGraph dg, int source, boolean[] visited) {

@@ -1,10 +1,21 @@
 package org.allincodec.java.dp;
 
 /**
+ * Climbing Staircase - Count Ways to Reach the Top
+ *
+ * <h2>Problem Statement</h2>
+ * Given a staircase with n steps, and the ability to climb either 1 or 2 steps at a
+ * time, count the number of distinct ways to reach the nth step. This is the classic
+ * Fibonacci-pattern DP problem.
+ * <p>
  * Optimal substructure: optimal solution to actual can be constructed from optimal solutions of its subproblems.
  * Overlapping subproblems: same subproblems are solved multiple times.
  * State transition: solution to a problem can be expressed as a function of solutions to smaller problems.
  *
+ * <h3>Example</h3>
+ * <pre>
+ * n = 3 -> 3 ways: (1,1,1), (1,2), (2,1)
+ * </pre>
  */
 public class Staircase {
 

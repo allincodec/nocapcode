@@ -1,5 +1,19 @@
 package org.allincodec.java.arrays.matrix;
 
+/**
+ * Range Sum Query for Multiple Sub-Matrices
+ *
+ * <h2>Problem Statement</h2>
+ * Given a 2D matrix A (1-indexed) and multiple queries, each specifying the top-left
+ * (B[i], C[i]) and bottom-right (D[i], E[i]) corners of a sub-matrix, return the sum
+ * of elements within each queried sub-matrix. A 2D prefix-sum matrix is precomputed
+ * once so each query is answered in O(1).
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * A = {{5,17,100,11},{0,0,2,8}}, query (1,1)-(2,2) -> sum of that sub-matrix
+ * </pre>
+ */
 public class CustomSubMatrixSum {
 
     public int[] solve(int[][] A, int[] B, int[] C, int[] D, int[] E) {
