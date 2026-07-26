@@ -754,6 +754,21 @@ Before coding, ask yourself:
 - [ ] Is space complexity acceptable?
 - [ ] Are there off-by-one errors?
 
+** Rule of Thumbs:**
+The rule:
+
+┌───────────────────────────────────┬───────┬───────────────┐                                                                                                                                                           
+│             Scenario              │ Array │   Direction   │
+├───────────────────────────────────┼───────┼───────────────┤                                                                                                                                                           
+│ Need to traceback actual items    │ 2D    │ any           │
+├───────────────────────────────────┼───────┼───────────────┤                                                                                                                                                           
+│ Each item used at most once (0/1) │ 1D    │ right to left │
+├───────────────────────────────────┼───────┼───────────────┤                                                                                                                                                           
+│ Each item used unlimited times    │ 1D    │ left to right │
+├───────────────────────────────────┼───────┼───────────────┤                                                                                                                                                           
+│ Need two rows simultaneously      │ 2D    │ any           │
+└───────────────────────────────────┴───────┴───────────────┘
+
 ---
 
 ## Key Takeaway

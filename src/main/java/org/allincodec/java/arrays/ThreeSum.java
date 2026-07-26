@@ -2,6 +2,20 @@ package org.allincodec.java.arrays;
 
 import java.util.*;
 
+/**
+ * 3Sum - Triplets Summing to a Target
+ *
+ * <h2>Problem Statement</h2>
+ * Given an array of integers nums, find all unique triplets whose elements sum to a
+ * given target (0 in the recursive variant). Includes both a backtracking/recursive
+ * solution and an iterative two-pointer solution on a sorted array with duplicate
+ * skipping.
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * nums = {-2, 0, 0, 2, 2}, target = 0 -> [[-2, 0, 2]]
+ * </pre>
+ */
 public class ThreeSum {
 
     public void threeSum(int[] nums, int index, int sum, List<Integer> curr, List<List<Integer>> res) {

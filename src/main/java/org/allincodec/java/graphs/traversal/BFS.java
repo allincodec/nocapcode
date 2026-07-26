@@ -6,6 +6,14 @@ import org.allincodec.java.graphs.DoublyLinkedList;
 import java.util.LinkedList;
 import java.util.Queue;
 
+/**
+ * Breadth-First Traversal of a Graph
+ *
+ * <h2>Problem Statement</h2>
+ * Given a directed graph and a source vertex, print the breadth-first traversal
+ * order starting from that source: visit the source, then all its unvisited
+ * neighbors level by level, using a queue and a visited-set to avoid revisiting nodes.
+ */
 public class BFS {
 
     private final DirectedGraph dg;

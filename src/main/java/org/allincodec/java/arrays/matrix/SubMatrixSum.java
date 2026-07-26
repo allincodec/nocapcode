@@ -2,6 +2,21 @@ package org.allincodec.java.arrays.matrix;
 
 import java.util.Arrays;
 
+/**
+ * Sub-Matrix Sum Queries and Sum of All Sub-Matrices
+ *
+ * <h2>Problem Statement</h2>
+ * Given a 2D matrix, support range sum queries over an arbitrary rectangular
+ * sub-matrix defined by corners (x1,y1)-(x2,y2), using: (1) a brute-force per-query
+ * traversal, and (2) a row-wise prefix-sum matrix for faster queries. Additionally,
+ * compute the sum of the sums of every possible sub-matrix within the matrix using a
+ * full 2D prefix-sum matrix.
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * mat = {{1,2,3,10},{4,5,6,11},{7,8,9,12}}, query (1,1)-(2,3) -> sum of that region
+ * </pre>
+ */
 public class SubMatrixSum {
 
     /**

@@ -3,9 +3,19 @@ package org.allincodec.java.dp;
 import java.util.ArrayList;
 import java.util.List;
 
-/*
-Given an integer A. Return minimum count of numbers, sum of whose squares is equal to A.
-*/
+/**
+ * Minimum Count of Perfect Squares Summing to N
+ *
+ * <h2>Problem Statement</h2>
+ * Given an integer A, return the minimum count of perfect square numbers (1, 4, 9,
+ * 16, ...) whose sum equals A. Solved bottom-up: for each value i, try subtracting
+ * every perfect square less than or equal to i and take the best (minimum) result.
+ *
+ * <h3>Example</h3>
+ * <pre>
+ * A = 12 -> 3  (4 + 4 + 4)
+ * </pre>
+ */
 public class MinimumSquares {
 
     public int countMinSquares(int A) {
