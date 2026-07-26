@@ -1,0 +1,18 @@
+min heap by end time
+
+jobsCount = 1
+for 1 -> n
+  if(start[i] >= endTimePrev)
+     jobsCount++
+  else
+
+
+ 1  5  2  1
+
+ step 1:  1 1 1 1   least minimum no. of candies
+ steps 2: check neighbors
+   if rating[i] > rating[i-1]  candies[i] = candies[i-1] + 1
+   if rating[i] > rating[i+1]  candies[i] = max(candies[i], candies[i+1] + 1)
+   1 2 2 1
+
+ step 3: right to left
