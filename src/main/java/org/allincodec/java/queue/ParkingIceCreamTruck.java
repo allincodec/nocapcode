@@ -57,7 +57,7 @@ public class ParkingIceCreamTruck {
     }
 
     public static void main(String[] args) {
-        int []  A = {1, 3, -1, -3, 5, 3, 6, 7};
+        int []  A = {10,6,9,-3,23,-1,34,56,67,-1,-4,-8,-2,9,10,34,67};
         ParkingIceCreamTruck parkingIceCreamTruck = new ParkingIceCreamTruck();
         System.out.println(Arrays.toString(parkingIceCreamTruck.slidingMaximum(A, 3)));
         System.out.println(Arrays.toString(parkingIceCreamTruck.slidingMaximum(new int[]{1}, 1)));
